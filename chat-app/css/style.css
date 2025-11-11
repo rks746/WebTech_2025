@@ -1,0 +1,124 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #e9eef3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  background: #fff;
+  width: 400px;
+  height: 600px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* HEADER */
+.chat-header {
+  background: #0078ff;
+  color: white;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.user-info h3 {
+  margin: 0;
+}
+.user-info p {
+  margin: 0;
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+/* SEARCH BAR */
+.chat-search {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+#search-bar {
+  width: 100%;
+  padding: 6px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* CHAT BODY */
+.chat-body {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background: #f5f5f5;
+}
+.message {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+.message .text {
+  padding: 8px 10px;
+  border-radius: 10px;
+  margin-bottom: 2px;
+  word-wrap: break-word;
+}
+.outgoing {
+  align-self: flex-end;
+}
+.outgoing .text {
+  background: #0078ff;
+  color: white;
+}
+.incoming .text {
+  background: #ddd;
+}
+.timestamp {
+  font-size: 0.7rem;
+  color: gray;
+  align-self: flex-end;
+}
+
+/* FOOTER */
+.chat-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  border-top: 1px solid #ccc;
+  background: #fafafa;
+}
+#emoji-btn {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+#message-input {
+  flex: 1;
+  resize: none;
+  height: 40px;
+  border-radius: 8px;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+#send-btn {
+  background: #0078ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+#send-btn:hover {
+  background: #005fcc;
+}
